@@ -1,0 +1,4 @@
+[toolchain]
+targets = ["thumbv8m.main-none-eabihf", "thumbv7em-none-eabi", "thumbv7m-none-eabi"]
+components = [ "rust-src", "llvm-tools-preview", "rustc-dev" ]
+channel = "nightly-2024-11-25"
