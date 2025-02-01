@@ -1,18 +1,5 @@
-[package]
-name = "embedded-hal-aht2x"
-authors = [ "shimun <shimun@shimun.net>" ]
-version = "0.2.0"
-edition = "2021"
-license = "MPL-2.0"
-description = "Driver for the AHT2x temperature and humidity sensor based on embedded-hal-async"
+[workspace]
+members = ["aht25-msg", "embedded-hal-aht25" ]
 
-[dependencies]
-crc = { version = "3.2.1", optional = true }
-defmt = { version = "0.3.10", optional = true }
-embedded-hal-async = "1.0.0"
-
-[features]
-default = ["crc"]
-crc = ["dep:crc"]
-defmt = ["dep:defmt"]
-float = []
+[workspace.dependencies]
+defmt = { version = "0.3.10" }
